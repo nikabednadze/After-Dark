@@ -1,69 +1,112 @@
 <!DOCTYPE html>
+<!-- HTML დოკუმენტის ძირითადი ელემენტი; lang განსაზღვრავს გვერდის ენას. -->
 <html lang="en">
+<!-- გვერდის პარამეტრები და გარე რესურსები; ეკრანზე პირდაპირ არ ჩანს. -->
 <head>
+    <!-- UTF-8 სიმბოლოების კოდირება. -->
     <meta charset="UTF-8">
+    <!-- ეკრანის სიგანეზე მორგება მობილური მოწყობილობებისთვის. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- ბრაუზერის ჩანართის სათაური. -->
     <title>Artists | AFTER DARK</title>
 
+    <!-- Google Fonts-იდან ძირითადი ფონტის ჩატვირთვა. -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- საერთო CSS ფაილის დაკავშირება. -->
     <link rel="stylesheet" href="css/style.css">
+    <!-- ბრაუზერის ჩანართის ხატულა (favicon). -->
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 
+<!-- გვერდის ხილული შიგთავსი. -->
 <body>
 
+    <!-- საიტის ზედა ნაწილი: ლოგო და ნავიგაცია. -->
     <header>
+        <!-- ლოგო, რომელიც მთავარ გვერდზე გადადის. -->
         <a href="index.html" class="logo">AFTER DARK</a>
 
+        <!-- დამალული checkbox ინახავს მენიუს ღია ან დახურულ მდგომარეობას. -->
         <input type="checkbox" id="menu-toggle">
+        <!-- ჰამბურგერის ღილაკი; დაწკაპუნება ცვლის checkbox-ის მდგომარეობას. -->
         <label for="menu-toggle" class="menu-icon">&#9776;</label>
 
+        <!-- გვერდებს შორის გადასასვლელი ბმულები. -->
         <nav>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="index.html">Home</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="gallery.html">Gallery</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. active კლასი აღნიშნავს მიმდინარე გვერდს. -->
             <a href="artists.html" class="active">Artists</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="styles.html">Styles</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="about.html">About</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="contact.html">Contact</a>
         </nav>
     </header>
 
+    <!-- გვერდის მთავარი შინაარსი. -->
     <main>
 
+        <!-- თემატური სექცია; class აკავშირებს მას CSS სტილებთან. -->
         <section class="page-heading">
+            <!-- ტექსტის აბზაცი. -->
             <p class="subtitle">THE MINDS BEHIND THE ART</p>
+            <!-- გვერდის მთავარი სათაური. -->
             <h1>Our Artists</h1>
+            <!-- ტექსტის აბზაცი. -->
             <p>Different minds. One vision.</p>
         </section>
 
+        <!-- თემატური სექცია; class აკავშირებს მას CSS სტილებთან. -->
         <section class="featured">
 
+            <!-- ელემენტების დაჯგუფება და CSS-ით განლაგება. -->
             <div class="art-grid">
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card artist-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/artist1.jpg" alt="Portrait of Raven">
+                    <!-- ბარათის სათაური. -->
                     <h3>Raven</h3>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>BLACKWORK & GOTHIC</span>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Inspired by mythology, darkness and classical art.</p>
                 </article>
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card artist-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/artist2.jpg" alt="Portrait of Lilith">
+                    <!-- ბარათის სათაური. -->
                     <h3>Lilith</h3>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>FINE LINE & ORNAMENTAL</span>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Finding beauty in delicate details and intricate patterns.</p>
                 </article>
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card artist-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/artist3.jpg" alt="Portrait of Ash">
+                    <!-- ბარათის სათაური. -->
                     <h3>Ash</h3>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>ABSTRACT & ENGRAVING</span>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Exploring unconventional forms and artistic expression.</p>
                 </article>
 
             </div>
 
+            <!-- ტექსტის აბზაცი. -->
             <p class="fictional-note">
                 Fictional artist profiles created for an educational project.
             </p>
@@ -72,7 +115,9 @@
 
     </main>
 
+    <!-- გვერდის ქვედა ნაწილი და საავტორო უფლების აღნიშვნა. -->
     <footer>
+        <!-- ტექსტის აბზაცი. -->
         <p>AFTER DARK &copy; 2026</p>
     </footer>
 

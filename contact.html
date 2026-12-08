@@ -1,79 +1,123 @@
 <!DOCTYPE html>
+<!-- HTML დოკუმენტის ძირითადი ელემენტი; lang განსაზღვრავს გვერდის ენას. -->
 <html lang="en">
+<!-- გვერდის პარამეტრები და გარე რესურსები; ეკრანზე პირდაპირ არ ჩანს. -->
 <head>
+    <!-- UTF-8 სიმბოლოების კოდირება. -->
     <meta charset="UTF-8">
+    <!-- ეკრანის სიგანეზე მორგება მობილური მოწყობილობებისთვის. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- ბრაუზერის ჩანართის სათაური. -->
     <title>Contact | AFTER DARK</title>
 
+    <!-- Google Fonts-იდან ძირითადი ფონტის ჩატვირთვა. -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- საერთო CSS ფაილის დაკავშირება. -->
     <link rel="stylesheet" href="css/style.css">
+    <!-- ბრაუზერის ჩანართის ხატულა (favicon). -->
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 
+<!-- გვერდის ხილული შიგთავსი. -->
 <body>
 
+    <!-- საიტის ზედა ნაწილი: ლოგო და ნავიგაცია. -->
     <header>
+        <!-- ლოგო, რომელიც მთავარ გვერდზე გადადის. -->
         <a href="index.html" class="logo">AFTER DARK</a>
 
+        <!-- დამალული checkbox ინახავს მენიუს ღია ან დახურულ მდგომარეობას. -->
         <input type="checkbox" id="menu-toggle">
+        <!-- ჰამბურგერის ღილაკი; დაწკაპუნება ცვლის checkbox-ის მდგომარეობას. -->
         <label for="menu-toggle" class="menu-icon">&#9776;</label>
 
+        <!-- გვერდებს შორის გადასასვლელი ბმულები. -->
         <nav>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="index.html">Home</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="gallery.html">Gallery</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="artists.html">Artists</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="styles.html">Styles</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
             <a href="about.html">About</a>
+            <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. active კლასი აღნიშნავს მიმდინარე გვერდს. -->
             <a href="contact.html" class="active">Contact</a>
         </nav>
     </header>
 
+    <!-- გვერდის მთავარი შინაარსი. -->
     <main>
 
+        <!-- თემატური სექცია; class აკავშირებს მას CSS სტილებთან. -->
         <section class="page-heading">
+            <!-- ტექსტის აბზაცი. -->
             <p class="subtitle">BREAK THE SILENCE</p>
+            <!-- გვერდის მთავარი სათაური. -->
             <h1>Get in Touch</h1>
+            <!-- ტექსტის აბზაცი. -->
             <p>Every great idea starts with a conversation.</p>
         </section>
 
+        <!-- თემატური სექცია; class აკავშირებს მას CSS სტილებთან. -->
         <section class="contact-section">
 
+            <!-- სადემონსტრაციო ფორმა; GET მეთოდი გამოიყენება, რეალური გაგზავნის სერვერი არ არის. -->
             <form class="contact-form" action="#" method="get">
 
+                <!-- ველის წარწერა; for უკავშირდება შესაბამის id-ს. -->
                 <label for="name">Full Name</label>
+                <!-- შესაყვანი ველი; type განსაზღვრავს მონაცემის ტიპს, required კი სავალდებულო შევსებას. -->
                 <input type="text" id="name"
                        placeholder="Your name"
                        minlength="2" required>
 
+                <!-- ველის წარწერა; for უკავშირდება შესაბამის id-ს. -->
                 <label for="email">Email Address</label>
+                <!-- შესაყვანი ველი; type განსაზღვრავს მონაცემის ტიპს, required კი სავალდებულო შევსებას. -->
                 <input type="email" id="email"
                        placeholder="Your email" required>
 
+                <!-- ველის წარწერა; for უკავშირდება შესაბამის id-ს. -->
                 <label for="style">Favorite Art Style</label>
 
+                <!-- ჩამოსაშლელი არჩევანის სია; required არჩევანს სავალდებულოს ხდის. -->
                 <select id="style" required>
+                    <!-- ჩამოსაშლელი სიის ერთ-ერთი არჩევანი. -->
                     <option value="">Select a style</option>
+                    <!-- ჩამოსაშლელი სიის ერთ-ერთი არჩევანი. -->
                     <option>Blackwork</option>
+                    <!-- ჩამოსაშლელი სიის ერთ-ერთი არჩევანი. -->
                     <option>Gothic</option>
+                    <!-- ჩამოსაშლელი სიის ერთ-ერთი არჩევანი. -->
                     <option>Fine Line</option>
+                    <!-- ჩამოსაშლელი სიის ერთ-ერთი არჩევანი. -->
                     <option>Ornamental</option>
+                    <!-- ჩამოსაშლელი სიის ერთ-ერთი არჩევანი. -->
                     <option>Abstract</option>
+                    <!-- ჩამოსაშლელი სიის ერთ-ერთი არჩევანი. -->
                     <option>Engraving</option>
                 </select>
 
+                <!-- ველის წარწერა; for უკავშირდება შესაბამის id-ს. -->
                 <label for="message">Your Message</label>
 
+                <!-- მრავალსტრიქონიანი ტექსტის ველი; rows სიმაღლეს, minlength მინიმალურ სიგრძეს განსაზღვრავს. -->
                 <textarea id="message"
                           rows="6"
                           minlength="10"
                           placeholder="Tell us about your ideas..."
                           required></textarea>
 
+                <!-- ფორმის გაგზავნის ღილაკი. -->
                 <button type="submit" class="btn">
                     Send Message
                 </button>
 
+                <!-- ტექსტის აბზაცი. -->
                 <p class="fictional-note">
                     Demonstration form for an educational project.
                     No messages are sent.
@@ -85,7 +129,9 @@
 
     </main>
 
+    <!-- გვერდის ქვედა ნაწილი და საავტორო უფლების აღნიშვნა. -->
     <footer>
+        <!-- ტექსტის აბზაცი. -->
         <p>AFTER DARK &copy; 2026</p>
     </footer>
 

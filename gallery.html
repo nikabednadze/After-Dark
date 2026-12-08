@@ -1,80 +1,125 @@
 <!DOCTYPE html>
+<!-- HTML დოკუმენტის ძირითადი ელემენტი; lang განსაზღვრავს გვერდის ენას. -->
 <html lang="en">
+<!-- გვერდის პარამეტრები და გარე რესურსები; ეკრანზე პირდაპირ არ ჩანს. -->
 <head>
+    <!-- UTF-8 სიმბოლოების კოდირება. -->
     <meta charset="UTF-8">
+    <!-- ეკრანის სიგანეზე მორგება მობილური მოწყობილობებისთვის. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ბრაუზერის ჩანართის სათაური. -->
     <title>Gallery | AFTER DARK</title>
+    <!-- Google Fonts-იდან ძირითადი ფონტის ჩატვირთვა. -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- საერთო CSS ფაილის დაკავშირება. ამავე ხაზზე favicon-იც არის დაკავშირებული. -->
     <link rel="stylesheet" href="css/style.css"><link rel="icon" type="image/png" href="images/favicon.png">
 </head>
+<!-- გვერდის ხილული შიგთავსი. -->
 <body>
     
+<!-- საიტის ზედა ნაწილი: ლოგო და ნავიგაცია. -->
 <header>
+    <!-- ლოგო, რომელიც მთავარ გვერდზე გადადის. -->
+    <a href="index.html" class="logo">AFTER DARK</a>
 
-    <a href="index.html" class="logo">AFTER DART</a>
+    <!-- დამალული checkbox ინახავს მენიუს ღია ან დახურულ მდგომარეობას. -->
+    <input type="checkbox" id="menu-toggle">
+    <!-- ჰამბურგერის ღილაკი; დაწკაპუნება ცვლის checkbox-ის მდგომარეობას. -->
+    <label for="menu-toggle" class="menu-icon">☰</label>
 
-    <label for="menu-toggle" class="menu-icon">
-        &#9776;
-    </label>
-
-
+    <!-- გვერდებს შორის გადასასვლელი ბმულები. -->
     <nav>
-
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="index.html">Home</a>
-        <a href="gallery.html">Gallery</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. active კლასი აღნიშნავს მიმდინარე გვერდს. -->
+        <a href="gallery.html" class="active">Gallery</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="artists.html">Artists</a>
-        <a href="styles.html">Style</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
+        <a href="styles.html">Styles</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="about.html">About</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="contact.html">Contact</a>
-
     </nav>
 </header>
 
+<!-- გვერდის მთავარი შინაარსი. -->
 <main>
 
+    <!-- თემატური სექცია; class აკავშირებს მას CSS სტილებთან. -->
     <section class="page-heading">
+        <!-- ტექსტის აბზაცი. -->
         <p class="subtitle">THE AFTER DARK COLLECTION</p>
+        <!-- გვერდის მთავარი სათაური. -->
         <h1>Our Gallery</h1>
+        <!-- ტექსტის აბზაცი. -->
         <P>Every piece tells a different story</p>
     </section>
 
+<!-- თემატური სექცია; class აკავშირებს მას CSS სტილებთან. -->
 <section class="featured">
 
+            <!-- ელემენტების დაჯგუფება და CSS-ით განლაგება. -->
             <div class="art-grid">
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/blackwork.jpg" alt="Blackwork illustration">
+                    <!-- ბარათის სათაური. -->
                     <h3>Blackwork</h3>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Bold contrasts and dark expression.</p>
                 </article>
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/gothic.jpg" alt="Gothic illustration">
+                    <!-- ბარათის სათაური. -->
                     <h3>Gothic</h3>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Inspired by darkness and history.</p>
                 </article>
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/fineline.jpg" alt="Fine line illustration">
+                    <!-- ბარათის სათაური. -->
                     <h3>Fine Line</h3>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Precision and delicate details.</p>
                 </article>
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/ornamental.jpg" alt="Ornamental illustration">
+                    <!-- ბარათის სათაური. -->
                     <h3>Ornamental</h3>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Symmetry and intricate patterns.</p>
                 </article>
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/abstract.jpg" alt="Abstract illustration">
+                    <!-- ბარათის სათაური. -->
                     <h3>Abstract</h3>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Expression without boundaries.</p>
                 </article>
 
+                <!-- დამოუკიდებელი შინაარსის ბარათი. -->
                 <article class="art-card">
+                    <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                     <img src="images/engraving.jpg" alt="Engraving illustration">
+                    <!-- ბარათის სათაური. -->
                     <h3>Engraving</h3>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Inspired by classical artwork.</p>
                 </article>
 
@@ -84,7 +129,9 @@
 
     </main>
 
+    <!-- გვერდის ქვედა ნაწილი და საავტორო უფლების აღნიშვნა. -->
     <footer>
+        <!-- ტექსტის აბზაცი. -->
         <p>AFTER DARK &copy; 2026</p>
     </footer>
 

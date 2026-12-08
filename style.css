@@ -1,0 +1,818 @@
+/* ლოკალური გოთიკური ფონტის რეგისტრაცია. */
+@font-face {
+    /* ფონტის ოჯახი და სათადარიგო ფონტი */
+    font-family: 'UnifrakturMaguntia';
+    /* ლოკალური ფონტის ფაილის მისამართი და ფორმატი */
+    src: url('../fonts/UnifrakturMaguntia/UnifrakturMaguntia-Regular.ttf')
+         format('truetype');
+    /* ჩატვირთვისას ტექსტის ჩვენების რეჟიმი */
+    font-display: swap;
+}
+
+
+:root {
+    /* CSS ცვლადი საერთო ფერთა პალიტრისთვის; გამოიყენება var() ფუნქციით */
+    --background: #0a0a0a;
+    /* CSS ცვლადი საერთო ფერთა პალიტრისთვის; გამოიყენება var() ფუნქციით */
+    --surface: #181818;
+    /* CSS ცვლადი საერთო ფერთა პალიტრისთვის; გამოიყენება var() ფუნქციით */
+    --text: #e8e5df;
+    /* CSS ცვლადი საერთო ფერთა პალიტრისთვის; გამოიყენება var() ფუნქციით */
+    --muted: #858585;
+    /* CSS ცვლადი საერთო ფერთა პალიტრისთვის; გამოიყენება var() ფუნქციით */
+    --accent: #8b0000;
+}
+
+
+* {
+    /* გარე დაშორება */
+    margin: 0;
+    /* შიდა დაშორება */
+    padding: 0;
+    /* ზომაში საზღვრისა და შიდა დაშორების გათვალისწინება */
+    box-sizing: border-box;
+}
+
+body {
+    /* ფონის ფერი ან გამოსახულება */
+    background: var(--background);
+    /* ტექსტის ფერი */
+    color: var(--text);
+    /* ფონტის ოჯახი და სათადარიგო ფონტი */
+    font-family: 'Space Grotesk', sans-serif;
+    /* სტრიქონებს შორის სიმაღლე */
+    line-height: 1.6;
+}
+
+a {
+    /* ტექსტის ფერი */
+    color: inherit;
+    /* ტექსტის დეკორაცია */
+    text-decoration: none;
+}
+
+.logo,
+h1,
+h2 {
+    /* ფონტის ოჯახი და სათადარიგო ფონტი */
+    font-family: 'UnifrakturMaguntia', serif;
+    /* ფონტის სისქე */
+    font-weight: 400;
+}
+
+
+header {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: flex;
+    /* Flexbox-ის მთავარ ღერძზე განაწილება */
+    justify-content: space-between;
+    /* ელემენტების გასწორება განლაგების ღერძზე */
+    align-items: center;
+    /* ელემენტების ახალ ხაზზე გადატანის რეჟიმი */
+    flex-wrap: wrap;
+    /* ელემენტებს შორის დაშორება */
+    gap: 1.5rem;
+    /* შიდა დაშორება */
+    padding: 1.5rem 5%;
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    /* ტექსტის ზომა */
+    font-size: 2rem;
+    /* ასოებს შორის დაშორება */
+    letter-spacing: 1px;
+}
+
+nav {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: flex;
+    /* ელემენტების ახალ ხაზზე გადატანის რეჟიმი */
+    flex-wrap: wrap;
+    /* ელემენტებს შორის დაშორება */
+    gap: 1.5rem;
+}
+
+nav a {
+    /* ტექსტის ფერი */
+    color: var(--muted);
+    /* სტილის ცვლილების გლუვი გადასვლა */
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    /* ტექსტის ფერი */
+    color: var(--text);
+}
+
+
+.hero {
+    /* მინიმალური სიმაღლე */
+    min-height: 80vh;
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: flex;
+    /* Flexbox-ის მიმართულება */
+    flex-direction: column;
+    /* Flexbox-ის მთავარ ღერძზე განაწილება */
+    justify-content: center;
+    /* ელემენტების გასწორება განლაგების ღერძზე */
+    align-items: flex-start;
+    /* შიდა დაშორება */
+    padding: 4rem 8%;
+
+    /* ფონის ფერი */
+    background-color: #211010;
+
+    /* ფონის გამოსახულება და გრადიენტი */
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.9),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url('../images/hero.jpg');
+
+    /* ფონის გამოსახულების ზომა */
+    background-size: cover;
+    /* ფონის პოზიცია */
+    background-position: center;
+    /* ფონის გამეორების რეჟიმი */
+    background-repeat: no-repeat;
+}
+
+.subtitle {
+    /* ტექსტის ფერი */
+    color: #b84a4a;
+    /* ტექსტის ზომა */
+    font-size: 0.8rem;
+    /* ასოებს შორის დაშორება */
+    letter-spacing: 4px;
+    /* ფონტის სისქე */
+    font-weight: bold;
+}
+
+.hero h1 {
+    /* ტექსტის ზომა; clamp ადგენს მინიმალურ, მოქნილ და მაქსიმალურ მნიშვნელობას */
+    font-size: clamp(2.5rem, 7vw, 6rem);
+    /* სტრიქონებს შორის სიმაღლე */
+    line-height: 1.1;
+    /* გარე დაშორება */
+    margin: 1.5rem 0;
+}
+
+.hero p:not(.subtitle) {
+    /* ტექსტის ფერი */
+    color: var(--muted);
+    /* ტექსტის ზომა */
+    font-size: 1.5rem;
+}
+
+
+.btn {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: inline-block;
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border: 1px solid var(--text);
+    /* შიდა დაშორება */
+    padding: 1rem 2rem;
+    /* დაშორება შესაბამის მხარეს */
+    margin-top: 2rem;
+    /* ასოების რეგისტრის გარდაქმნა */
+    text-transform: uppercase;
+    /* ასოებს შორის დაშორება */
+    letter-spacing: 2px;
+    /* სტილის ცვლილების გლუვი გადასვლა */
+    transition: 0.3s;
+}
+
+.btn:hover {
+    /* ფონის ფერი ან გამოსახულება */
+    background: var(--text);
+    /* ტექსტის ფერი */
+    color: var(--background);
+    /* ელემენტის ვიზუალური გადაადგილება */
+    transform: translateY(-3px);
+}
+
+
+.featured {
+    /* შიდა დაშორება */
+    padding: 5rem 8%;
+    /* ტექსტის გასწორება */
+    text-align: center;
+}
+
+.featured h2 {
+    /* ტექსტის ზომა; clamp ადგენს მინიმალურ, მოქნილ და მაქსიმალურ მნიშვნელობას */
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    /* გარე დაშორება */
+    margin: 1rem 0 2rem;
+}
+
+.art-grid {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: grid;
+    /* Grid-ის სვეტების ზომა და ავტომატური მორგება */
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 240px), 1fr)
+    );
+    /* ელემენტებს შორის დაშორება */
+    gap: 1.5rem;
+}
+
+.art-card {
+    /* ფონის ფერი ან გამოსახულება */
+    background: var(--surface);
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border: 1px solid #333;
+    /* საზღვრებს გარეთ გასული შიგთავსის მართვა */
+    overflow: hidden;
+    /* სტილის ცვლილების გლუვი გადასვლა */
+    transition: 0.3s;
+}
+
+.art-card img {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: block;
+    /* სიგანე */
+    width: 100%;
+    /* სიგანისა და სიმაღლის თანაფარდობა */
+    aspect-ratio: 3 / 4;
+    /* სურათის ჩარჩოში მორგების რეჟიმი */
+    object-fit: cover;
+    /* სურათის ვიზუალური ფილტრი */
+    filter: grayscale(100%);
+    /* სტილის ცვლილების გლუვი გადასვლა */
+    transition: 0.4s;
+}
+
+.art-card:hover {
+    /* ელემენტის ვიზუალური გადაადგილება */
+    transform: translateY(-6px);
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border-color: var(--accent);
+}
+
+.art-card:hover img {
+    /* სურათის ვიზუალური ფილტრი */
+    filter: grayscale(0%);
+}
+
+.art-card h3 {
+    /* ტექსტის ზომა */
+    font-size: 1.5rem;
+    /* დაშორება შესაბამის მხარეს */
+    margin-top: 1rem;
+}
+
+.art-card p {
+    /* ტექსტის ფერი */
+    color: var(--muted);
+    /* შიდა დაშორება */
+    padding: 0.5rem 1rem 1.5rem;
+}
+
+
+footer {
+    /* ტექსტის გასწორება */
+    text-align: center;
+    /* შიდა დაშორება */
+    padding: 2rem;
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border-top: 1px solid #333;
+    /* ტექსტის ფერი */
+    color: var(--muted);
+    /* ტექსტის ზომა */
+    font-size: 0.8rem;
+    /* ასოებს შორის დაშორება */
+    letter-spacing: 2px;
+}
+
+#menu-toggle,
+.menu-icon{
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: none;
+}
+
+/* Media Query: წესები 768px ან უფრო ვიწრო ეკრანისთვის. */
+@media (max-width: 768px){
+    /* შეცდომა: HTML-ში კლასი menu-icon არის და არა menu-iconP. */
+    .menu-iconP{
+        /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+        display: block;
+        /* ტექსტის ზომა */
+        font-size: 2rem;
+        /* მაუსის კურსორის სახე */
+        cursor: pointer;
+    }
+}
+
+nav{
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: none;
+    /* Flexbox-ის მიმართულება */
+    flex-direction: column;
+    /* სიგანე */
+    width:  100%;
+    /* ელემენტებს შორის დაშორება */
+    gap: 1rem;
+}
+
+/* checkbox-ის მონიშვნისას მის შემდეგ მდებარე nav გამოჩნდება. */
+#menu-toggle:checked ~ nav{
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: flex;
+}
+
+.hero{
+    /* შიდა დაშორება */
+    padding: 3rem 5%;
+}
+
+.featured{
+    /* შიდა დაშორება */
+    padding: 3rem 5%;
+}
+
+.btn{
+    /* შიდა დაშორება */
+    padding: 0.8rem 1.2rem
+}
+
+.page-heading{
+    /* ტექსტის გასწორება */
+    text-align: center;
+    /* შიდა დაშორება */
+    padding: 5rem 5% 2rem;
+}
+
+.page-heading h1{
+    /* ტექსტის ზომა; clamp ადგენს მინიმალურ, მოქნილ და მაქსიმალურ მნიშვნელობას */
+    font-size: clamp(3rem, 8vw, 6rem);
+    /* გარე დაშორება */
+    margin: 1rem 0;
+    /* სტრიქონებს შორის სიმაღლე */
+    line-height: 1.2;
+}
+
+.page-heading p:not(.subtitle) {
+    /* ტექსტის ფერი */
+    color: var(--muted);
+}
+
+nav a.active{
+    /* ტექსტის ფერი */
+    color: var(--text);
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border-bottom: 1px solid #b84a4a;
+}
+
+/* ===== ARTISTS PAGE ===== */
+
+.artist-card img {
+    /* სიგანისა და სიმაღლის თანაფარდობა */
+    aspect-ratio: 3 / 4;
+    /* სურათის ჩარჩოში მორგების რეჟიმი */
+    object-fit: cover;
+    /* სურათის ვიზუალური ფილტრი */
+    filter: grayscale(100%) brightness(0.8);
+}
+
+.artist-card:hover img {
+    /* სურათის ვიზუალური ფილტრი */
+    filter: grayscale(0%) brightness(1);
+/* შეცდომა: დახურვის შემდეგ ზედმეტი a სიმბოლოა. */
+}a
+
+.artist-card h3 {
+    /* ფონტის ოჯახი და სათადარიგო ფონტი */
+    font-family: 'UnifrakturMaguntia', serif;
+    /* ტექსტის ზომა */
+    font-size: 2.5rem;
+    /* ფონტის სისქე */
+    font-weight: 400;
+}
+
+.artist-card span {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: block;
+    /* ტექსტის ფერი */
+    color: #b84a4a;
+    /* ტექსტის ზომა */
+    font-size: 0.75rem;
+    /* ასოებს შორის დაშორება */
+    letter-spacing: 2px;
+    /* შიდა დაშორება */
+    padding: 0.5rem;
+}
+
+.fictional-note {
+    /* ტექსტის ფერი */
+    color: var(--muted);
+    /* ტექსტის ზომა */
+    font-size: 0.8rem;
+    /* დაშორება შესაბამის მხარეს */
+    margin-top: 2rem;
+}
+
+.styles-list{
+    /* ელემენტის სიგანის შეზღუდვა */
+    max-width: 1100px;
+    /* გარე დაშორება */
+    margin: 0 auto;
+    /* შიდა დაშორება */
+    padding: 3rem 5% 5rem;
+}
+
+.style-item{
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: flex;
+    /* ელემენტების ახალ ხაზზე გადატანის რეჟიმი */
+    flex-wrap: wrap;
+    /* ელემენტების გასწორება განლაგების ღერძზე */
+    align-items: center;
+    /* ელემენტებს შორის დაშორება */
+    gap: 2rem;
+    /* შიდა დაშორება */
+    padding: 2rem 0;
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border-bottom: 1px solid #333;
+}
+
+.style-item img{
+    /* Flexbox-ში ზრდა, შემცირება და საწყისი ზომა */
+    flex: 1 1 280px;
+    /* სიგანე */
+    width: 100%;
+    /* ელემენტის სიგანის შეზღუდვა */
+    min-width: 0;
+    /* ელემენტის სიგანის შეზღუდვა */
+    max-width: 400px;
+    /* სიგანისა და სიმაღლის თანაფარდობა */
+    aspect-ratio: 4 / 3;
+    /* სურათის ჩარჩოში მორგების რეჟიმი */
+    object-fit: cover;
+    /* სურათის ვიზუალური ფილტრი */
+    filter: grayscale(100%);
+    /* სტილის ცვლილების გლუვი გადასვლა */
+    transition: 0.4s;
+}
+
+.style-item:hover img{
+    /* სურათის ვიზუალური ფილტრი */
+    filter: grayscale(0%);
+}
+.style-item div{
+    /* Flexbox-ში ზრდა, შემცირება და საწყისი ზომა */
+    flex: 1 1 240px;
+    /* ელემენტის სიგანის შეზღუდვა */
+    min-width: 0;
+}
+
+.style-item span{
+    /* ტექსტის ფერი */
+    color: #b84a4a;
+    /* ტექსტის ზომა */
+    font-size: 0.9rem;
+    /* ასოებს შორის დაშორება */
+    letter-spacing: 3px;
+}
+
+.style-item h2{
+    /* ტექსტის ზომა; clamp ადგენს მინიმალურ, მოქნილ და მაქსიმალურ მნიშვნელობას */
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    /* გარე დაშორება */
+    margin: 0.5rem 0 1rem;
+}
+
+.style-item p{
+    /* ტექსტის ფერი */
+    color: var(--muted);
+    /* სტრიქონებს შორის სიმაღლე */
+    line-height: 1.8;
+}
+
+
+
+#menu-toggle,
+.menu-icon {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: none;
+}
+
+header nav {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: flex;
+    /* Flexbox-ის მიმართულება */
+    flex-direction: row;
+    /* ელემენტების გასწორება განლაგების ღერძზე */
+    align-items: center;
+    /* სიგანე */
+    width: auto;
+    /* ელემენტებს შორის დაშორება */
+    gap: 1.5rem;
+}
+
+/* Media Query: წესები 768px ან უფრო ვიწრო ეკრანისთვის. */
+@media (max-width: 768px) {
+    .menu-icon {
+        /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+        display: block;
+        /* მაუსის კურსორის სახე */
+        cursor: pointer;
+        /* ტექსტის ზომა */
+        font-size: 1.8rem;
+    }
+
+    header nav {
+        /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+        display: none;
+        /* Flexbox-ის მიმართულება */
+        flex-direction: column;
+        /* სიგანე */
+        width: 100%;
+    }
+
+    /* checkbox-ის მონიშვნისას მის შემდეგ მდებარე nav გამოჩნდება. */
+    #menu-toggle:checked ~ nav {
+        /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+        display: flex;
+    }
+}
+
+
+
+.style-item:nth-child(even) {
+    /* Flexbox-ის მიმართულება */
+    flex-direction: row-reverse;
+}
+
+.style-item img {
+    /* სურათის ჩარჩოში მორგების რეჟიმი */
+    object-fit: contain;
+    /* ფონის ფერი */
+    background-color: #181818;
+}
+
+
+
+.logo,
+h1,
+h2 {
+    /* ფონტის ოჯახი და სათადარიგო ფონტი */
+    font-family: 'UnifrakturMaguntia', serif;
+    /* ფონტის სისქე */
+    font-weight: 400;
+}
+
+.page-hero{
+    /* ტექსტის გასწორება */
+    text-align: center;
+    /* შიდა დაშორება */
+    padding: 5rem 5% 3rem;
+}
+
+.page-hero h1{
+    /* ტექსტის ზომა; clamp ადგენს მინიმალურ, მოქნილ და მაქსიმალურ მნიშვნელობას */
+    font-size: clamp(2.5rem, 7vw, 6rem);
+    /* სტრიქონებს შორის სიმაღლე */
+    line-height: 1.2;
+    /* გარე დაშორება; აქ o შეცდომაა და 0 უნდა იყოს */
+    margin: 1rem o;
+}
+
+.page-hero p:not(.subtitle){
+    /* ტექსტის ფერი */
+    color: var(--muted);
+}
+
+.about-section{
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: grid;
+    /* Grid-ის სვეტების ზომა და ავტომატური მორგება */
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)
+    );
+    /* ელემენტების გასწორება განლაგების ღერძზე */
+    align-items: center;
+    /* ელემენტებს შორის დაშორება */
+    gap: 3rem;
+    /* ელემენტის სიგანის შეზღუდვა */
+    max-width: 12000px;
+    /* გარე დაშორება */
+    margin: 0 auto;
+    /* შიდა დაშორება */
+    padding: 3rem 5%;
+}
+
+.about-section img:hover{
+    /* სურათის ვიზუალური ფილტრი */
+    filter: grayscale(0%);
+}
+
+.about-text h2{
+    /* ტექსტის ზომა; clamp ადგენს მინიმალურ, მოქნილ და მაქსიმალურ მნიშვნელობას */
+    font-size: clamp(2rem, 5vw, 4rem);
+    /* გარე დაშორება */
+    margin: 1rem 0;
+}
+
+.about-text p:not(.subtitle){
+    /* ტექსტის ფერი */
+    color: var(--muted);
+    /* სტრიქონებს შორის სიმაღლე */
+    line-height: 1.8;
+    /* დაშორება შესაბამის მხარეს */
+    margin-bottom: 1.5rem;
+}
+
+.philosophy {
+    /* ტექსტის გასწორება */
+    text-align: center;
+    /* ფონის ფერი ან გამოსახულება */
+    background: var(--surface);
+    /* შიდა დაშორება */
+    padding: 5rem 8%;
+    /* დაშორება შესაბამის მხარეს */
+    margin-top: 3rem;
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border-top: 1px solid #333;
+}
+
+.philosophy h2 {
+    /* ტექსტის ზომა; clamp ადგენს მინიმალურ, მოქნილ და მაქსიმალურ მნიშვნელობას */
+    font-size: clamp(2rem, 5vw, 4rem);
+    /* სტრიქონებს შორის სიმაღლე */
+    line-height: 1.3;
+    /* გარე დაშორება */
+    margin: 1.5rem 0;
+}
+
+.philosophy p:not(.subtitle) {
+    /* ტექსტის ფერი */
+    color: var(--muted);
+}
+
+
+.contact-section {
+    /* ელემენტის სიგანის შეზღუდვა */
+    max-width: 750px;
+    /* გარე დაშორება */
+    margin: 0 auto;
+    /* შიდა დაშორება */
+    padding: 3rem 5% 5rem;
+}
+
+.contact-form {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: flex;
+    /* Flexbox-ის მიმართულება */
+    flex-direction: column;
+    /* ელემენტებს შორის დაშორება */
+    gap: 1rem;
+    /* შიდა დაშორება; clamp ადგენს მინიმალურ, მოქნილ და მაქსიმალურ მნიშვნელობას */
+    padding: clamp(1rem, 4vw, 3rem);
+    /* ფონის ფერი ან გამოსახულება */
+    background: var(--surface);
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border: 1px solid #333;
+}
+
+.contact-form label {
+    /* ტექსტის ზომა */
+    font-size: 0.85rem;
+    /* ასოების რეგისტრის გარდაქმნა */
+    text-transform: uppercase;
+    /* ასოებს შორის დაშორება */
+    letter-spacing: 2px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    /* სიგანე */
+    width: 100%;
+    /* შიდა დაშორება */
+    padding: 1rem;
+    /* ფონის ფერი ან გამოსახულება */
+    background: var(--background);
+    /* ტექსტის ფერი */
+    color: var(--text);
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border: 1px solid #444;
+    /* ფონტის პარამეტრები */
+    font: inherit;
+    /* სტილის ცვლილების გლუვი გადასვლა */
+    transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    /* ელემენტის გარე კონტური */
+    outline: none;
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border-color: #b84a4a;
+}
+
+.contact-form textarea {
+    /* ველის ზომის შეცვლის მიმართულება */
+    resize: vertical;
+}
+
+.contact-form .btn {
+    /* ფონის ფერი ან გამოსახულება */
+    background: transparent;
+    /* ტექსტის ფერი */
+    color: var(--text);
+    /* ფონტის ოჯახი და სათადარიგო ფონტი */
+    font-family: inherit;
+    /* მაუსის კურსორის სახე */
+    cursor: pointer;
+}
+
+.contact-form .btn:hover {
+    /* ფონის ფერი ან გამოსახულება */
+    background: var(--text);
+    /* ტექსტის ფერი */
+    color: var(--background);
+}
+
+img[src="images/studio.jpg"] {
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: block;
+    /* სიგანე */
+    width: 100%;
+    /* ელემენტის სიგანის შეზღუდვა */
+    max-width: 100%;
+    /* სიმაღლე */
+    height: 450px;
+    /* სურათის ჩარჩოში მორგების რეჟიმი */
+    object-fit: cover;
+    /* საზღვრის ფერი, სისქე ან სტილი */
+    border: 1px solid #333;
+}
+
+#menu-toggle{
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: none;
+}
+
+.menu-icon{
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: none;
+}
+
+/* Media Query: წესები 768px ან უფრო ვიწრო ეკრანისთვის. */
+@media (max-width:768px) {
+    header{position: relative;
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: flex;
+    /* Flexbox-ის მთავარ ღერძზე განაწილება */
+    justify-content: space-between;
+    /* ელემენტების გასწორება განლაგების ღერძზე */
+    align-items: center;
+    /* Flexbox-ის მიმართულება */
+    flex-direction: row;
+    /* შიდა დაშორება */
+    padding: 1.5rem 5%;
+/* აქ Media Query ნაადრევად იხურება; მომდევნო წესები ყველა ეკრანზე მოქმედებს. */
+}}
+
+.menu-icon{
+    /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+    display: block;
+    /* პოზიციონირების რეჟიმი */
+    position: absolute;
+    /* ზედა კიდიდან დაშორება */
+    top: 1.5rem;
+    /* მარჯვენა კიდიდან დაშორება */
+    right: 5%;
+    /* ტექსტის ზომა */
+    font-size: 1.8rem;
+    /* ტექსტის ფერი */
+    color: #e8e5df;
+    /* მაუსის კურსორის სახე */
+    cursor: pointer;
+}
+
+header nav {
+        /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+        display: none;
+        /* Flexbox-ის მიმართულება */
+        flex-direction: column;
+        /* სიგანე */
+        width: 100%;
+        /* ტექსტის გასწორება */
+        text-align: center;
+        /* დაშორება შესაბამის მხარეს */
+        padding-top: 1.5rem;
+        /* ელემენტებს შორის დაშორება */
+        gap: 1.5rem;
+    }
+
+    /* checkbox-ის მონიშვნისას მის შემდეგ მდებარე nav გამოჩნდება. */
+    #menu-toggle:checked ~ nav {
+        /* ელემენტის ჩვენებისა და განლაგების რეჟიმი */
+        display: flex;
+    }

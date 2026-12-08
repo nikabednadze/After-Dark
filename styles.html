@@ -1,97 +1,159 @@
 <!DOCTYPE html>
+<!-- HTML დოკუმენტის ძირითადი ელემენტი; lang განსაზღვრავს გვერდის ენას. -->
 <html lang="en">
+<!-- გვერდის პარამეტრები და გარე რესურსები; ეკრანზე პირდაპირ არ ჩანს. -->
 <head>
+    <!-- UTF-8 სიმბოლოების კოდირება. -->
     <meta charset="UTF-8">
+    <!-- ეკრანის სიგანეზე მორგება მობილური მოწყობილობებისთვის. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ბრაუზერის ჩანართის სათაური. -->
     <title>Styles | AFTER DARK</title>
 
+    <!-- Google Fonts-იდან ძირითადი ფონტის ჩატვირთვა. -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- საერთო CSS ფაილის დაკავშირება. -->
     <link rel="stylesheet" href="css/style.css">
+    <!-- ბრაუზერის ჩანართის ხატულა (favicon). -->
     <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
+<!-- გვერდის ხილული შიგთავსი. -->
 <body>
 
+<!-- საიტის ზედა ნაწილი: ლოგო და ნავიგაცია. -->
 <header>
+    <!-- ლოგო, რომელიც მთავარ გვერდზე გადადის. -->
     <a href="index.html" class="logo">AFTER DARK</a>
 
+    <!-- დამალული checkbox ინახავს მენიუს ღია ან დახურულ მდგომარეობას. -->
     <input type="checkbox" id="menu-toggle">
+    <!-- ჰამბურგერის ღილაკი; დაწკაპუნება ცვლის checkbox-ის მდგომარეობას. -->
     <label for="menu-toggle" class="menu-icon">&#9776;</label>
 
+    <!-- გვერდებს შორის გადასასვლელი ბმულები. -->
     <nav>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="index.html">Home</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="gallery.html">Gallery</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="artists.html">Artists</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. active კლასი აღნიშნავს მიმდინარე გვერდს. -->
         <a href="styles.html" class="active">Styles</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="about.html">About</a>
+        <!-- ბმული; href განსაზღვრავს გადასასვლელ მისამართს. -->
         <a href="contact.html">Contact</a>
     </nav>
 </header>
 
+<!-- გვერდის მთავარი შინაარსი. -->
 <main>
 
+      <!-- თემატური სექცია; class აკავშირებს მას CSS სტილებთან. -->
       <section class="page-heading">
+        <!-- ტექსტის აბზაცი. -->
         <p class="subtitle">SIX FORMS OF EXPRESSION</p>
+        <!-- გვერდის მთავარი სათაური. -->
         <h1>Our Styles</h1> 
+        <!-- ტექსტის აბზაცი. -->
         <p>Art has no single language.</p>
       </section>
       
+<!-- თემატური სექცია; class აკავშირებს მას CSS სტილებთან. -->
 <section class="styles-list">
 
+            <!-- დამოუკიდებელი შინაარსის ბარათი. -->
             <article class="style-item">
+                <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                 <img src="images/blackwork.jpg" alt="Blackwork artwork">
+                <!-- ელემენტების დაჯგუფება და CSS-ით განლაგება. -->
                 <div>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>01 /</span>
+                    <!-- სექციის სათაური. -->
                     <h2>Blackwork</h2>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Defined by bold black shapes, strong contrasts
                     and powerful compositions.</p>
                 </div>
             </article>
 
+            <!-- დამოუკიდებელი შინაარსის ბარათი. -->
             <article class="style-item">
+                <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                 <img src="images/gothic.jpg" alt="Gothic artwork">
+                <!-- ელემენტების დაჯგუფება და CSS-ით განლაგება. -->
                 <div>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>02 /</span>
+                    <!-- სექციის სათაური. -->
                     <h2>Gothic</h2>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Inspired by medieval architecture, mythology
                     and the mysterious beauty of darkness.</p>
                 </div>
             </article>
 
+            <!-- დამოუკიდებელი შინაარსის ბარათი. -->
             <article class="style-item">
+                <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                 <img src="images/fineline.jpg" alt="Fine line artwork">
+                <!-- ელემენტების დაჯგუფება და CSS-ით განლაგება. -->
                 <div>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>03 /</span>
+                    <!-- სექციის სათაური. -->
                     <h2>Fine Line</h2>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Delicate lines, subtle details and
                     minimalist artistic expression.</p>
                 </div>
             </article>
 
+            <!-- დამოუკიდებელი შინაარსის ბარათი. -->
             <article class="style-item">
+                <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                 <img src="images/ornamental.jpg" alt="Ornamental artwork">
+                <!-- ელემენტების დაჯგუფება და CSS-ით განლაგება. -->
                 <div>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>04 /</span>
+                    <!-- სექციის სათაური. -->
                     <h2>Ornamental</h2>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Intricate patterns, symmetry and
                     decorative compositions.</p>
                 </div>
             </article>
 
+            <!-- დამოუკიდებელი შინაარსის ბარათი. -->
             <article class="style-item">
+                <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                 <img src="images/abstract.jpg" alt="Abstract artwork">
+                <!-- ელემენტების დაჯგუფება და CSS-ით განლაგება. -->
                 <div>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>05 /</span>
+                    <!-- სექციის სათაური. -->
                     <h2>Abstract</h2>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Unconventional shapes and expressive
                     compositions without traditional boundaries.</p>
                 </div>
             </article>
 
+            <!-- დამოუკიდებელი შინაარსის ბარათი. -->
             <article class="style-item">
+                <!-- სურათი; src არის ფაილის მისამართი, alt კი ალტერნატიული აღწერა. -->
                 <img src="images/engraving.jpg" alt="Engraving artwork">
+                <!-- ელემენტების დაჯგუფება და CSS-ით განლაგება. -->
                 <div>
+                    <!-- მცირე ტექსტური ელემენტი დამატებითი ინფორმაციისთვის. -->
                     <span>06 /</span>
+                    <!-- სექციის სათაური. -->
                     <h2>Engraving</h2>
+                    <!-- ტექსტის აბზაცი. -->
                     <p>Inspired by historical illustrations,
                     classical prints and detailed linework.</p>
                 </div>
@@ -101,7 +163,9 @@
 
     </main>
 
+    <!-- გვერდის ქვედა ნაწილი და საავტორო უფლების აღნიშვნა. -->
     <footer>
+        <!-- ტექსტის აბზაცი. -->
         <p>AFTER DARK &copy; 2026</p>
     </footer>
 
